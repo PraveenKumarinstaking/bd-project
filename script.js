@@ -3,6 +3,7 @@
    For Subhuuuuu 🎂
    ======================================== */
 
+
 // ==========================================
 // 1. CONFETTI SYSTEM
 // ==========================================
@@ -317,12 +318,16 @@ class MusicController {
     if (!this.audio) return;
     if (this.isPlaying) {
       this.audio.pause();
-      this.toggle.textContent = '🔇';
-      this.toggle.classList.remove('playing');
+      if (this.toggle) {
+        this.toggle.textContent = '🔇';
+        this.toggle.classList.remove('playing');
+      }
     } else {
       this.audio.play().catch(err => console.error("Audio playback failed:", err));
-      this.toggle.textContent = '🎵';
-      this.toggle.classList.add('playing');
+      if (this.toggle) {
+        this.toggle.textContent = '🎵';
+        this.toggle.classList.add('playing');
+      }
     }
     this.isPlaying = !this.isPlaying;
   }
@@ -331,8 +336,10 @@ class MusicController {
     if (!this.audio || this.isPlaying) return;
     this.audio.play()
       .then(() => {
-        this.toggle.textContent = '🎵';
-        this.toggle.classList.add('playing');
+        if (this.toggle) {
+          this.toggle.textContent = '🎵';
+          this.toggle.classList.add('playing');
+        }
         this.isPlaying = true;
       })
       .catch(err => console.warn("Background music autoplay blocked:", err));
@@ -426,10 +433,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const galleryReveal = new ScrollReveal('.gallery-item');
   galleryReveal.observe();
 
-  // Lyrics reveal on scroll
-  const lyricsReveal = new ScrollReveal('.lyric-line');
-  lyricsReveal.observe();
-
   // Video Gallery Interaction
   const videoItems = document.querySelectorAll('.video-item');
   videoItems.forEach(item => {
@@ -459,6 +462,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Entrance
   const entrance = new EntranceHandler(() => {
     // Start all the magic!
+    music.play();
     notes.start();
     confetti.burst(window.innerWidth / 2, window.innerHeight / 3, 180);
     setTimeout(() => confetti.rain(4000), 1000);
