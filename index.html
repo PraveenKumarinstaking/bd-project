@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="A special birthday celebration for Subhuuuuu — filled with love, joy, and warm wishes!">
+  <title>🎂 Happy Birthday Subhuuuuu! 🎉</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎂</text></svg>">
+</head>
+
+<body>
+
+  <!-- Entrance Overlay -->
+  <div class="entrance-overlay" id="entrance-overlay">
+    <div class="entrance-icon">🎁</div>
+    <div class="entrance-text">You have a surprise!</div>
+    <div class="entrance-hint">✨ Tap anywhere to open ✨</div>
+  </div>
+
+  <!-- Background Effects -->
+  <div class="bg-overlay"></div>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Music Toggle -->
+  <button class="music-toggle" id="music-toggle" aria-label="Toggle music">🔇</button>
+
+  <!-- Background Music (Local MP3) -->
+  <audio id="birthday-audio" src="eppadi-vandhaayo.mp3" preload="auto" loop></audio>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-badge">✨ A Special Day ✨</div>
+    <h1 class="hero-title">Happy Birthday!</h1>
+    <h2 class="hero-name">Subhuuuuu</h2>
+    <div class="hero-divider"></div>
+    <p class="hero-subtitle">
+      <span id="typing-text"></span>
+      <span class="typing-cursor"></span>
+    </p>
+    <div class="scroll-hint">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ============ CAKE SECTION ============ -->
+  <section class="cake-section" id="cake">
+    <div class="section-header">
+      <div class="section-label">🎂 Make a Wish</div>
+      <h2 class="section-title">Blow the Candles!</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="cake-wrapper" title="Click to blow the candles!">
+      <div class="cake-container">
+        <!-- Candles -->
+        <div class="candles">
+          <div class="candle">
+            <div class="candle-flame"></div>
+            <div class="candle-stick"></div>
+          </div>
+          <div class="candle">
+            <div class="candle-flame"></div>
+            <div class="candle-stick"></div>
+          </div>
+          <div class="candle">
+            <div class="candle-flame"></div>
+            <div class="candle-stick"></div>
+          </div>
+          <div class="candle">
+            <div class="candle-flame"></div>
+            <div class="candle-stick"></div>
+          </div>
+          <div class="candle">
+            <div class="candle-flame"></div>
+            <div class="candle-stick"></div>
+          </div>
+        </div>
+        <!-- Cake Layers -->
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-base"></div>
+      </div>
+    </div>
+
+    <p class="cake-message">👆 <em>Click the cake</em> to blow the candles and make a wish!</p>
+  </section>
+
+  <!-- ============ WISHES SECTION ============ -->
+  <section class="wishes-section" id="wishes">
+    <div class="section-header">
+      <div class="section-label">💌 Heartfelt Wishes</div>
+      <h2 class="section-title">Birthday Wishes For You</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="wishes-grid">
+      <div class="wish-card">
+        <span class="wish-icon">🌟</span>
+        <h3>Shine Bright</h3>
+        <p>May this new year of your life bring you all the happiness you deserve. You light up every room you walk
+          into, Subhuuuuu. Keep shining!</p>
+      </div>
+
+      <div class="wish-card">
+        <span class="wish-icon">💖</span>
+        <h3>Endless Love</h3>
+        <p>Wishing you a birthday surrounded by the people who love you most. May your heart be full of joy and your
+          days be full of laughter.</p>
+      </div>
+
+      <div class="wish-card">
+        <span class="wish-icon">🎯</span>
+        <h3>Dream Big</h3>
+        <p>Every dream you have is valid and achievable. This year, may you conquer every goal and surprise yourself
+          with how far you can go!</p>
+      </div>
+
+      <div class="wish-card">
+        <span class="wish-icon">🦋</span>
+        <h3>Beautiful Soul</h3>
+        <p>Your kindness and warmth make the world a better place. Never change who you are — you're absolutely
+          wonderful just as you are, Subhuuuuu.</p>
+      </div>
+
+      <div class="wish-card">
+        <span class="wish-icon">🎵</span>
+        <h3>Melody of Joy</h3>
+        <p>May your birthday be like a beautiful song — full of perfect moments, sweet memories, and a melody that stays
+          in your heart forever.</p>
+      </div>
+
+      <div class="wish-card">
+        <span class="wish-icon">🌈</span>
+        <h3>Colorful Adventures</h3>
+        <p>Here's to new adventures, exciting journeys, and colorful memories! May this year paint your life with the
+          most vibrant colors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUOTE SECTION ============ -->
+  <section class="quote-section" id="quote">
+    <div class="quote-mark">"</div>
+    <p class="quote-text">
+      The more you praise and celebrate your life, the more there is in life to celebrate.
+    </p>
+    <p class="quote-author">— Oprah Winfrey</p>
+  </section>
+
+  <!-- ============ GALLERY SECTION ============ -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header">
+      <div class="section-label">📸 Celebration Vibes</div>
+      <h2 class="section-title">Happiest Moments</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Images -->
+      <div class="gallery-item" data-label="✨ Memory 0"><img src="assets/gallery/IMG-20260408-WA0000.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 1"><img src="assets/gallery/IMG-20260408-WA0001.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 2"><img src="assets/gallery/IMG-20260408-WA0002.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 3"><img src="assets/gallery/IMG-20260408-WA0003.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 4"><img src="assets/gallery/IMG-20260408-WA0004.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 5"><img src="assets/gallery/IMG-20260408-WA0005.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 6"><img src="assets/gallery/IMG-20260408-WA0006.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 7"><img src="assets/gallery/IMG-20260408-WA0007.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 8"><img src="assets/gallery/IMG-20260408-WA0008.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 9"><img src="assets/gallery/IMG-20260408-WA0009.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 10"><img src="assets/gallery/IMG-20260408-WA0010.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 11"><img src="assets/gallery/IMG-20260408-WA0011.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 12"><img src="assets/gallery/IMG-20260408-WA0012.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 13"><img src="assets/gallery/IMG-20260408-WA0013.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 14"><img src="assets/gallery/IMG-20260408-WA0014.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 15"><img src="assets/gallery/IMG-20260408-WA0015.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 16"><img src="assets/gallery/IMG-20260408-WA0016.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 17"><img src="assets/gallery/IMG-20260408-WA0017.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 18"><img src="assets/gallery/IMG-20260408-WA0018.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 19"><img src="assets/gallery/IMG-20260408-WA0019.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 20"><img src="assets/gallery/IMG-20260408-WA0020.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 21"><img src="assets/gallery/IMG-20260408-WA0021.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 22"><img src="assets/gallery/IMG-20260408-WA0022.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 23"><img src="assets/gallery/IMG-20260408-WA0023.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 30"><img src="assets/gallery/IMG-20260408-WA0030.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 31"><img src="assets/gallery/IMG-20260408-WA0031.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 32"><img src="assets/gallery/IMG-20260408-WA0032.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 33"><img src="assets/gallery/IMG-20260408-WA0033.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 35"><img src="assets/gallery/IMG-20260408-WA0035.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 36"><img src="assets/gallery/IMG-20260408-WA0036.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 39"><img src="assets/gallery/IMG-20260408-WA0039.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 41"><img src="assets/gallery/IMG-20260408-WA0041.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 44"><img src="assets/gallery/IMG-20260408-WA0044.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 45"><img src="assets/gallery/IMG-20260408-WA0045.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 46"><img src="assets/gallery/IMG-20260408-WA0046.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 59"><img src="assets/gallery/IMG-20260408-WA0059.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 60"><img src="assets/gallery/IMG-20260408-WA0060.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 61"><img src="assets/gallery/IMG-20260408-WA0061.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 62"><img src="assets/gallery/IMG-20260408-WA0062.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 63"><img src="assets/gallery/IMG-20260408-WA0063.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 64"><img src="assets/gallery/IMG-20260408-WA0064.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 65"><img src="assets/gallery/IMG-20260408-WA0065.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 67"><img src="assets/gallery/IMG-20260408-WA0067.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 68"><img src="assets/gallery/IMG-20260408-WA0068.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 69"><img src="assets/gallery/IMG-20260408-WA0069.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 70"><img src="assets/gallery/IMG-20260408-WA0070.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 71"><img src="assets/gallery/IMG-20260408-WA0071.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 72"><img src="assets/gallery/IMG-20260408-WA0072.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 75"><img src="assets/gallery/IMG-20260408-WA0075.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 76"><img src="assets/gallery/IMG-20260408-WA0076.jpg" alt="Memory"
+          loading="lazy"></div>
+      <div class="gallery-item" data-label="✨ Memory 78"><img src="assets/gallery/IMG-20260408-WA0078.jpg" alt="Memory"
+          loading="lazy"></div>
+
+      <!-- Videos -->
+      <div class="gallery-item video-item" data-label="🎬 Special Video 1">
+        <video src="assets/gallery/VID-20260408-WA0024.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+      <div class="gallery-item video-item" data-label="🎬 Special Video 2">
+        <video src="assets/gallery/VID-20260408-WA0025.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+      <div class="gallery-item video-item" data-label="🎬 Special Video 3">
+        <video src="assets/gallery/VID-20260408-WA0026.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+      <div class="gallery-item video-item" data-label="🎬 Special Video 4">
+        <video src="assets/gallery/VID-20260408-WA0027.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+      <div class="gallery-item video-item" data-label="🎬 Special Video 5">
+        <video src="assets/gallery/VID-20260408-WA0028.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+      <div class="gallery-item video-item" data-label="🎬 Special Video 6">
+        <video src="assets/gallery/VID-20260408-WA0029.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+      <div class="gallery-item video-item" data-label="🎬 Special Video 7">
+        <video src="assets/gallery/VID-20260408-WA0037.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+      <div class="gallery-item video-item" data-label="🎬 Special Video 8">
+        <video src="assets/gallery/VID-20260408-WA0038.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+      <div class="gallery-item video-item" data-label="🎬 Special Video 9">
+        <video src="assets/gallery/VID-20260408-WA0079.mp4" preload="metadata" muted loop></video>
+        <div class="video-overlay"><span class="play-icon">▶</span></div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="footer-heart">❤️</div>
+    <p>
+      Made with love for<br>
+      <span class="footer-name">Subhuuuuu</span>
+    </p>
+    <p style="margin-top: 0.5rem;">🎂 Have the most amazing birthday! 🎂</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
