@@ -459,7 +459,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // Entrance
   const entrance = new EntranceHandler(() => {
     // Start all the magic!
-    music.play();
     notes.start();
     confetti.burst(window.innerWidth / 2, window.innerHeight / 3, 180);
     setTimeout(() => confetti.rain(4000), 1000);
